@@ -1,0 +1,16 @@
+{
+  "name": "ts-mastery",
+  "version": "1.0.0",
+  "description": "TypeScript learning system — 6-week structured curriculum",
+  "scripts": {
+    "drill": "tsx",
+    "test": "vitest run",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
